@@ -1,0 +1,11 @@
+# Part 4: Technical Communication
+
+## Scenario Response
+
+I chose Pull Request #3145 on the beetbox/beets GitHub repository because it is relatively simple and easy to relate to. This particular pull request involves extending beets functionality by creating a plugin for implementing playlist queries, and therefore, the problem described was more easily understood than many other complicated issues discussed in the other pull requests. In general, this PR deals with file handling, queries processing, and extensions through a plugin mechanism, making it relevant to the knowledge I've gained through internships and personal projects.
+
+The fact that I am experienced in backend development and working with modular applications made this pull request the best choice for me. At my two internships in WellnessZ and Devry, I was responsible for backend system development, REST API creation, and building data and workflow processes using Node.js, MongoDB, Redis, and RabbitMQ. In particular, at my WellnessZ internship, I implemented a fault tolerant data normalization and rendering engine that involved deeply nested JSON data and had to be carefully validated and processed. Similarly, while developing my EventFlow and Social Media Microservices personal projects, I used routing, workflows, and modular backend components.
+
+First, I expect to face difficulties related to the knowledge of internal logic of the beets query engine and the way custom query classes can work together with other plugins. Second, I should deal with the issue of cross-platform file path normalization as playlists might include file paths from several operating systems. Also, the correct handling of incorrect playlists and stability during parsing are important aspects.
+
+In order to solve those problems, I will start with analyzing how queries are implemented in other plugins and what methods they employ to register their commands and filters. I will conduct incremental tests by checking every piece of code separately instead of integrating all of it into the code at once. My previous experience in debugging the processes of backend logic in the production environment will be valuable as well. I will also apply automated unit tests to detect any potential incompatibility across platforms or broken functionality of existing plugins.
